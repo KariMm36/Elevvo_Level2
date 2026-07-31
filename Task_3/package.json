@@ -1,0 +1,20 @@
+{
+  "name": "observability-express-architecture",
+  "version": "1.0.0",
+  "description": "Modular Express API Architecture with Observability Logging and Security Middleware",
+  "main": "src/app.ts",
+  "scripts": {
+    "start": "ts-node src/app.ts",
+    "test": "ts-node test_task3.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

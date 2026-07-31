@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+dev.db
+dev.db-journal
+.DS_Store
+*.log
+
+# Excluded per user request
+README.md
+*.md
+test_*.ts
+test_*.js
